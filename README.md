@@ -1,1 +1,1 @@
-Saludos a todo el mundo
+Saludos a todos los españoles
